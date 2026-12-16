@@ -1,0 +1,147 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Early automated deduction",
+    "part": "I · History"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Resolution as refutation",
+    "part": "I · Classical logic"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Tableaux and related proof trees",
+    "part": "I · Classical logic"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. The inverse method",
+    "part": "I · Classical logic"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Logical normal forms",
+    "part": "I · Classical logic"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Clausification without explosive growth",
+    "part": "I · Classical logic"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Equality in a saturation prover",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Unification across term theories",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Rewriting terms into useful forms",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Identity in sequent-oriented proof search",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Proving geometric claims mechanically",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Numerical constraints and the choice of domain",
+    "part": "I · Equality and theories"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Automating inductive arguments",
+    "part": "I · Induction"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Induction by consistency and rewriting",
+    "part": "I · Induction"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Reasoning in classical type theory",
+    "part": "II · Higher-order logic"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Solving equations between functions",
+    "part": "II · Higher-order logic"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Representing systems in a logical framework",
+    "part": "II · Higher-order logic"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Checking proofs in dependent type systems",
+    "part": "II · Higher-order logic"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Defeasible conclusions",
+    "part": "II · Nonclassical logics"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Deduction with more than two truth values",
+    "part": "II · Nonclassical logics"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Compiling nonclassical truth into classical formulas",
+    "part": "II · Nonclassical logics"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Connections beyond classical logic",
+    "part": "II · Nonclassical logics"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Reasoning about structured classes and relations",
+    "part": "II · Decidable classes and models"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. Model checking on finite structures",
+    "part": "II · Decidable classes and models"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. Resolution as a decision algorithm",
+    "part": "II · Decidable classes and models"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26. Finding candidate terms quickly",
+    "part": "II · Implementation"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27. Designing a prover around ordered equality",
+    "part": "II · Implementation"
+  },
+  {
+    "file": "docs/28.md",
+    "title": "28. Goal-connected proof search",
+    "part": "II · Implementation"
+  }
+]
